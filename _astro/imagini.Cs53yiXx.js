@@ -1,0 +1,1 @@
+import{r as e}from"./format.B68UY78j.js";var t=(t,n=480)=>e(`/p/${t.replace(/\.jpg$/,``)}-${n}.webp`);export{t};
